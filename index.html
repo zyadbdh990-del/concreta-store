@@ -1,95 +1,182 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Concreta | عالم الديكور</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f8f5ef;color:#29251f}
-header{background:#29251f;color:white;padding:22px;text-align:center}
-.logo{font-size:34px;font-weight:bold;letter-spacing:3px;color:#d9b77b}
-header p{margin:8px 0 0;color:#eee}
-nav{background:#39332b;text-align:center;padding:14px}
-nav a{color:white;text-decoration:none;margin:0 12px}
-.hero{padding:65px 20px;text-align:center;background:linear-gradient(135deg,#e9ddc9,#b99b72)}
-.hero h1{font-size:34px;margin:0 0 15px}
-.hero p{font-size:18px;line-height:1.8}
-.btn{display:inline-block;background:#29251f;color:white;padding:14px 28px;border-radius:7px;text-decoration:none;margin-top:12px}
-h2{text-align:center;margin:45px 0 25px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:20px;max-width:1100px;margin:auto}
-.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 3px 15px #0001;text-align:center;padding-bottom:20px}
-.card img{width:100%;height:230px;object-fit:cover;background:#eee}
-.card h3{margin:16px 8px}
-.card p{color:#777}
-.card a{background:#29251f;color:white;padding:11px 22px;border-radius:6px;text-decoration:none;display:inline-block}
-.about{text-align:center;padding:35px 20px;background:#eee7db;line-height:2}
-footer{text-align:center;background:#29251f;color:white;padding:25px;line-height:2}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONCRETA | عالم الديكور والقطع المنزلية</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, Tahoma, sans-serif;
+      background-color: #f6f6f6;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #29251f;
+      color: #ffffff;
+      padding: 25px 20px;
+      text-align: center;
+    }
+    .logo {
+      font-size: 34px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    header p {
+      margin: 8px 0 0;
+      color: #eeeeee;
+      font-size: 15px;
+    }
+    nav {
+      background-color: #39332b;
+      text-align: center;
+      padding: 12px 10px;
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin: 0 14px;
+      font-size: 15px;
+      font-weight: bold;
+      display: inline-block;
+      padding: 4px 0;
+    }
+    nav a:hover {
+      color: #e6c79c;
+    }
+    .hero {
+      background-color: #ffffff;
+      padding: 55px 20px;
+      text-align: center;
+      border-bottom: 1px solid #e5e5e5;
+    }
+    .hero h1 {
+      font-size: 32px;
+      margin: 0 0 12px;
+      color: #29251f;
+    }
+    .hero p {
+      font-size: 17px;
+      color: #555555;
+      max-width: 650px;
+      margin: 0 auto 24px;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #25d366;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 26px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 16px;
+    }
+    h2 {
+      text-align: center;
+      margin: 45px 0 25px;
+      font-size: 26px;
+      color: #29251f;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    .card {
+      background-color: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+      background-color: #eaeaea;
+    }
+    .card-body {
+      padding: 16px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 19px;
+      color: #29251f;
+    }
+    .price {
+      color: #8a5a2b;
+      font-weight: bold;
+      font-size: 18px;
+      margin-bottom: 14px;
+    }
+    .card a {
+      display: inline-block;
+      background-color: #29251f;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .card a:hover {
+      background-color: #25d366;
+    }
+    .about {
+      background-color: #ffffff;
+      max-width: 900px;
+      margin: 45px auto 0;
+      padding: 35px 20px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+    .about p {
+      color: #555555;
+      margin: 0;
+      font-size: 16px;
+    }
+    footer {
+      text-align: center;
+      background-color: #29251f;
+      color: #ffffff;
+      padding: 25px 15px;
+      margin-top: 45px;
+      font-size: 14px;
+    }
+    footer a {
+      color: #25d366;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
 </head>
 <body>
 
-<header>
-<div class="logo">CONCRETA</div>
-<p>فن الديكور يبدأ من التفاصيل</p>
-</header>
+  <header>
+    <div class="logo">CONCRETA</div>
+    <p>قطع ديكور وإكسسوارات منزلية بتصميم عصري</p>
+  </header>
 
-<nav>
-<a href="#home">الرئيسية</a>
-<a href="#products">منتجاتنا</a>
-<a href="#about">من نحن</a>
-<a href="#contact">تواصل معنا</a>
-</nav>
+  <nav>
+    <a href="#products">المنتجات</a>
+    <a href="#about">عن المتجر</a>
+    <a href="#contact">تواصل معنا</a>
+  </nav>
 
-<section class="hero" id="home">
-<h1>خلي بيتك مميز مع Concreta</h1>
-<p>مجسمات جبس وقطع ديكور بتصميمات وألوان مميزة<br>اختار قطعتك وضيف لمسة فنية لمكانك</p>
-<a class="btn" href="#products">اكتشف منتجاتنا</a>
-</section>
+  <section class="hero">
+    <h1>لمسة أناقة لكل ركن في بيتك</h1>
+    <p>تشكيلة مميزة من القطع الديكورية المصنوعة بعناية لتناسب ذوقك وتضيف طابعاً مميزاً لمساحتك.</p>
+    <a class="btn" href="
 
-<h2 id="products">منتجاتنا المميزة</h2>
-
-<section class="products">
-<div class="card">
-<img src="chef.jpg" alt="مجسم الشيف">
-<h3>مجسمات الشيف</h3>
-<p>لمسة مميزة لديكور مطبخك</p>
-<a href="https://wa.me/20XXXXXXXXXX">اطلب الآن</a>
-</div>
-
-<div class="card">
-<img src="decor.jpg" alt="قطع ديكور">
-<h3>قطع ديكور متنوعة</h3>
-<p>تصميمات تضيف جمال لمكانك</p>
-<a href="https://wa.me/20XXXXXXXXXX">اطلب الآن</a>
-</div>
-
-<div class="card">
-<img src="bowls.jpg" alt="أطباق ديكور">
-<h3>أطباق وقطع فنية</h3>
-<p>تفاصيل وألوان جذابة</p>
-<a href="https://wa.me/20XXXXXXXXXX">اطلب الآن</a>
-</div>
-
-<div class="card">
-<img src="flowers.jpg" alt="ديكورات الورود">
-<h3>ديكورات الورود</h3>
-<p>أناقة تناسب كل مكان</p>
-<a href="https://wa.me/20XXXXXXXXXX">اطلب الآن</a>
-</div>
-</section>
-
-<section class="about" id="about">
-<h2>عن Concreta</h2>
-<p>بنقدم مجسمات جبس وقطع ديكور بتصميمات متنوعة واهتمام بالتفاصيل، علشان نضيف لمسة جمال وتميز لكل بيت.</p>
-</section>
-
-<footer id="contact">
-<h3>CONCRETA</h3>
-<p>للطلب والاستفسار تواصل معنا</p>
-<p>جميع الحقوق محفوظة © Concreta 2026</p>
-</footer>
-
-</body>
-</html>
